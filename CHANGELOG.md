@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.9 (2026-11-29)
+
+- New theme, **Christmas** (⚙ → Theme): a winter night with snow, buildings outlined in warm
+  fairy lights, and a giant Christmas tree in a plaza in the middle of the city, with a
+  twinkling garland and a star. Agents with nothing to do gather around the tree.
+
 ## 1.0.8 (2026-11-23)
 
 - A **Check for updates** button at the bottom of the ⚙ menu, next to the version.

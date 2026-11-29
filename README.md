@@ -1,28 +1,51 @@
 <p align="center">
-  <img src="docs/media/icon.png" width="96" alt="Agentville icon">
+  <img src="docs/media/icon.png" width="110" alt="Agentville icon">
 </p>
 
 <h1 align="center">Agentville</h1>
 
 <p align="center">
   <b>Watch Claude Code work inside a 3D city built from your code.</b><br>
-  For VS Code.<br><br>
-  <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&color=3df2ff" alt="Open VSX version"></a><br><br>
-  <a href="https://fguerreir0.github.io/agentville/">Website</a> ·
-  <a href="#install">Install</a> ·
-  <a href="#help">Help</a>
+  <sub>A VS Code extension · Works with Claude Code</sub>
+</p>
+
+<p align="center">
+  <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&color=3df2ff" alt="Open VSX version"></a>
+  <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/dt/fguerreir0/agentville?label=installs&color=ff8a4c" alt="Installs"></a>
+  <img src="https://img.shields.io/badge/price-free%20week%2C%20then%20%E2%82%AC2%2C99%20once-46ff9a" alt="Free for a week, then €2,99 once">
+</p>
+
+<p align="center">
+  <a href="https://fguerreir0.github.io/agentville/"><b>Website</b></a> ·
+  <a href="#install"><b>Install</b></a> ·
+  <a href="#themes"><b>Themes</b></a> ·
+  <a href="#help"><b>Help</b></a>
 </p>
 
 ![Claude and its subagents walking the streets of a city built from a real repo](docs/media/demo.gif)
 
-Your folders become districts and your files become buildings. While Claude Code works,
-you see it walk to each file it reads, light up each file it edits, and run commands at the
-bank. Subagents get their own colored orbs. When Claude needs your permission, it turns
-amber with a **!**, so you never miss it.
+Your folders become districts and your files become buildings. While Claude Code works, you
+see it walk to each file it reads, light up each file it edits, and run commands at the bank.
+Subagents get their own colored orbs. When Claude needs your permission, it turns amber with
+a **!**, so you never miss it.
+
+---
+
+<h2 align="center">🎄 New for the holidays: the Christmas theme</h2>
 
 <p align="center">
-  🌐 <b><a href="https://fguerreir0.github.io/agentville/">See it in action on the website →</a></b>
+  <img src="docs/media/christmas.gif" alt="A giant Christmas tree in the middle of the city, with twinkling lights and a star, snow falling over buildings outlined in warm fairy lights" width="760">
 </p>
+
+<p align="center">
+  A winter night over your code. A <b>giant Christmas tree</b> rises from a plaza in the middle
+  of the city, with a twinkling garland, baubles and a star on top. Snow falls, the buildings
+  are outlined in warm fairy lights, and when Claude and its subagents have nothing to do, they
+  <b>gather around the tree</b>.<br><br>
+  <b>⚙ → Theme → Christmas</b>
+</p>
+
+---
 
 ## Install
 
@@ -36,13 +59,14 @@ amber with a **!**, so you never miss it.
 
    Or from a terminal: `code --install-extension fguerreir0.agentville-<version>.vsix`.
 
-     > **Don't double-click the `.vsix`.** On Windows with Visual Studio installed, that opens
-     > Visual Studio's installer, which fails with *"One or more extensions are for Visual
-     > Studio Code"*. Install it from inside VS Code as above.
+   > **Don't double-click the `.vsix`.** On Windows with Visual Studio installed, that opens
+   > Visual Studio's installer, which fails with *"One or more extensions are for Visual
+   > Studio Code"*. Install it from inside VS Code as above.
 2. Click **Install** when it offers to set up its Claude Code plugin.
 3. Start Claude Code in the folder you have open. That's it.
 
-You need [Claude Code](https://code.claude.com) and VS Code 1.99 or later.
+You need [Claude Code](https://code.claude.com) and VS Code 1.99 or later. Once installed,
+Agentville keeps itself up to date.
 
 ## What you see
 
@@ -64,6 +88,18 @@ You need [Claude Code](https://code.claude.com) and VS Code 1.99 or later.
   </tr>
 </table>
 
+## Themes
+
+Three looks, one click away in the **⚙** menu.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/landmarks.png" alt="The city in the Midnight theme: deep blue, cyan outlines"><br><b>Midnight</b><br><sub>Deep blue night, cyan outlines</sub></td>
+    <td width="33%" align="center"><img src="docs/media/theme-miami.png" alt="The city in the Miami theme: purple sky, turquoise buildings and a striped sun"><br><b>Miami</b><br><sub>A neon coast: the sun sinks at dusk, a moon rises at night</sub></td>
+    <td width="33%" align="center"><img src="docs/media/theme-christmas.jpg" alt="The city in the Christmas theme: a giant tree in the middle, snow and fairy lights"><br><b>Christmas</b><br><sub>A giant tree, fairy lights and snow</sub></td>
+  </tr>
+</table>
+
 ### A city that lives
 
 Even when Claude is quiet, the city goes on. Each part has its own switch in the **⚙** menu,
@@ -79,13 +115,6 @@ under **City life**:
 - **Lights:** a building stays lit for a couple of minutes after it's read or edited.
 - **Day & night:** the sky follows the time of day.
 
-### Themes
-
-Pick a look in the same menu: **Midnight** (deep blue, cyan outlines) or **Miami** (a neon
-coast at sunset: purple sky, pink and turquoise glow, a striped sun on the horizon).
-
-<img src="docs/media/theme-miami.png" alt="The city in the Miami theme: purple sky, turquoise buildings and a striped sun on the horizon">
-
 ## Choose your view
 
 <table>
@@ -99,8 +128,9 @@ coast at sunset: purple sky, pink and turquoise glow, a striped sun on the horiz
   </tr>
 </table>
 
-Agentville starts in the Explorer. Switch any time with the **⚙** button in the city (it remembers your choice), or **Agentville: Switch View** from the
-Command Palette. Either way, the city follows Claude Code wherever it runs.
+Agentville starts in the Explorer. Switch any time with the **⚙** button in the city (it
+remembers your choice), or **Agentville: Switch View** from the Command Palette. Either way,
+the city follows Claude Code wherever it runs.
 
 ### Chat with Claude, right beside the city
 
@@ -123,7 +153,13 @@ and Agentville's city shows those sessions just the same.
 
 ### Controls
 
-**Drag** to orbit · **scroll** to zoom · **right-drag** to pan · **click an agent** to follow it · **double-click** it to ride along in the close-up, just behind it between the buildings (drag, scroll or Esc to leave) · **Busiest** keeps the camera on whichever agent is doing the most, in the close-up too · the frame icon resets the view.
+| | |
+|---|---|
+| **Drag** · **scroll** · **right-drag** | orbit · zoom · pan |
+| **Click an agent** | follow it |
+| **Double-click an agent** | ride along in the close-up, just behind it between the buildings (drag, scroll or Esc to leave) |
+| **Busiest** | keep the camera on whichever agent is doing the most, in the close-up too |
+| **Frame icon** | reset the view |
 
 ## Privacy
 
@@ -149,6 +185,9 @@ it received and why anything was ignored. Most often the fix is one of these:
 
 - Start Claude Code from the same folder VS Code has open.
 - Run **Agentville: Install Claude Code Plugin**, then start a new Claude session.
+
+**Want the latest version now?** **Check for updates** at the bottom of the **⚙** menu, or
+**Agentville: Check for Updates** from the Command Palette.
 
 Still stuck, or have an idea? [Open an issue](https://github.com/FGuerreir0/agentville/issues/new/choose).
 More about Agentville on the [website](https://fguerreir0.github.io/agentville/).
