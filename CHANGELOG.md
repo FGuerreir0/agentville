@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1 (2026-12-19)
+
+- Closer to VS Code's guidelines for extensions: dialogs only when there's a choice to make
+  (plain answers are notifications again), a **Don't Show Again** on every notification, and
+  no prices in the city's celebration or in the recap at the end of the Pro trial.
+- The Marketplace lists Agentville as **Free** (the city is free; Pro is optional).
+
 ## 1.1.0 (2026-12-19)
 
 - **Agentville is free, for good.** The city (up to 2,000 buildings), its agents, following
