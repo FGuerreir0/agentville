@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&color=3df2ff" alt="Open VSX version"></a>
   <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/dt/fguerreir0/agentville?label=installs&color=ff8a4c" alt="Installs"></a>
-  <img src="https://img.shields.io/badge/price-free%20week%2C%20then%20%E2%82%AC0%2C99%20once-46ff9a" alt="Free for a week, then €0,99 once">
+  <img src="https://img.shields.io/badge/price-free%20%C2%B7%20Pro%20%E2%82%AC0%2C99%20once-46ff9a" alt="Free, with Pro for €0,99 once">
 </p>
 
 <p align="center">
@@ -95,8 +95,8 @@ Three looks, one click away in the **⚙** menu.
 <table>
   <tr>
     <td width="33%" align="center"><img src="docs/media/landmarks.png" alt="The city in the Midnight theme: deep blue, cyan outlines"><br><b>Midnight</b><br><sub>Deep blue night, cyan outlines</sub></td>
-    <td width="33%" align="center"><img src="docs/media/theme-miami.png" alt="The city in the Miami theme: purple sky, turquoise buildings and a striped sun"><br><b>Miami</b><br><sub>A neon coast: the sun sinks at dusk, a moon rises at night</sub></td>
-    <td width="33%" align="center"><img src="docs/media/theme-christmas.jpg" alt="The city in the Christmas theme: a giant tree in the middle, snow and fairy lights"><br><b>Christmas</b><br><sub>A giant tree, fairy lights and snow</sub></td>
+    <td width="33%" align="center"><img src="docs/media/theme-miami.png" alt="The city in the Miami theme: purple sky, turquoise buildings and a striped sun"><br><b>Miami</b> · Pro<br><sub>A neon coast: the sun sinks at dusk, a moon rises at night</sub></td>
+    <td width="33%" align="center"><img src="docs/media/theme-christmas.jpg" alt="The city in the Christmas theme: a giant tree in the middle, snow and fairy lights"><br><b>Christmas</b> · Pro<br><sub>A giant tree, fairy lights and snow</sub></td>
   </tr>
 </table>
 
@@ -107,13 +107,13 @@ under **City life**:
 
 - **Construction:** a new file's building rises from the ground, a deleted one comes down,
   and buildings grow or shrink as their files do.
-- **Git:** a soft light floats over every file with uncommitted changes, a commit sets off
+- **Git** (Pro): a soft light floats over every file with uncommitted changes, a commit sets off
   fireworks over HQ, and the branch name stands on HQ's plaza.
-- **Trails:** the streets agents walk most glow, like worn paths, and the districts where they
+- **Trails** (Pro): the streets agents walk most glow, like worn paths, and the districts where they
   spend their time warm up.
 - **Traffic:** little lights travel the streets.
 - **Lights:** a building stays lit for a couple of minutes after it's read or edited.
-- **Day & night:** the sky follows the time of day.
+- **Day & night** (Pro): the sky follows the time of day.
 
 ## Choose your view
 
@@ -132,7 +132,7 @@ Agentville starts in the Explorer. Switch any time with the **⚙** button in th
 remembers your choice), or **Agentville: Switch View** from the Command Palette. Either way,
 the city follows Claude Code wherever it runs.
 
-### Chat with Claude, right beside the city
+### Chat with Claude, right beside the city (Pro)
 
 In the big view, Agentville has its own chat panel: pick the model and mode, approve edits
 with a diff, and see time, tokens and cost for every run. Click any building to open the file
@@ -157,8 +157,8 @@ and Agentville's city shows those sessions just the same.
 |---|---|
 | **Drag** · **scroll** · **right-drag** | orbit · zoom · pan |
 | **Click an agent** | follow it |
-| **Double-click an agent** | ride along in the close-up, just behind it between the buildings (drag, scroll or Esc to leave) |
-| **Busiest** | keep the camera on whichever agent is doing the most, in the close-up too |
+| **Double-click an agent** | (Pro) ride along in the close-up, just behind it between the buildings (drag, scroll or Esc to leave) |
+| **Busiest** | (Pro) keep the camera on whichever agent is doing the most, in the close-up too |
 | **Camera icon** | share your city: save a picture of it, signed, to post anywhere |
 | **Frame icon** | reset the view |
 
@@ -177,7 +177,13 @@ and Haiku for quick questions.
 
 ## Pricing
 
-Free for a week of use, then **€0,99, once**. No subscription.
+**Free, for good:** the city (up to 2,000 buildings) in the Midnight theme, its agents and
+subagents, following them, construction, traffic and lights, and **Share your city**.
+
+**Pro, €0,99 once:** the Miami and Christmas themes (and every theme to come), the close-up,
+the chat, **Busiest**, Git markers and fireworks, trails, day and night, cities of up to
+20,000 buildings, and pictures without the signature. Every Pro extra is yours to try for a
+week of use. No subscription.
 
 ## Help
 

@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.0 (2026-12-19)
+
+- **Agentville is free, for good.** The city (up to 2,000 buildings), its agents, following
+  them, construction, traffic, lights and Share your city never stop working, in the Midnight
+  theme. **Pro** (€0,99, once) adds the Miami and Christmas themes and every theme to come, the
+  close-up, the chat, Busiest, Git markers and fireworks, trails, day and night, cities of up
+  to 20,000 buildings, and pictures without the signature.
+- The free week is now a week of Pro. When it ends, nothing stops: a recap shows what your
+  agents did that week, with a picture of your city.
+- Buying is quicker: back in VS Code after the checkout, Agentville asks for the key, and
+  fills it in from the clipboard when you've copied it.
+
 ## 1.0.10 (2026-12-18)
 
 - 1,000 downloads on Open VSX, thank you! To celebrate, Agentville now costs **€0,99, once**
