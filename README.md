@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&color=3df2ff" alt="Open VSX version"></a>
   <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/dt/fguerreir0/agentville?label=installs&color=ff8a4c" alt="Installs"></a>
-  <img src="https://img.shields.io/badge/price-free%20week%2C%20then%20%E2%82%AC2%2C99%20once-46ff9a" alt="Free for a week, then €2,99 once">
+  <img src="https://img.shields.io/badge/price-free%20week%2C%20then%20%E2%82%AC0%2C99%20once-46ff9a" alt="Free for a week, then €0,99 once">
 </p>
 
 <p align="center">
@@ -159,6 +159,7 @@ and Agentville's city shows those sessions just the same.
 | **Click an agent** | follow it |
 | **Double-click an agent** | ride along in the close-up, just behind it between the buildings (drag, scroll or Esc to leave) |
 | **Busiest** | keep the camera on whichever agent is doing the most, in the close-up too |
+| **Camera icon** | share your city: save a picture of it, signed, to post anywhere |
 | **Frame icon** | reset the view |
 
 ## Privacy
@@ -176,7 +177,7 @@ and Haiku for quick questions.
 
 ## Pricing
 
-Free for a week of use, then **€2,99, once**. No subscription.
+Free for a week of use, then **€0,99, once**. No subscription.
 
 ## Help
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.10 (2026-12-18)
+
+- 1,000 downloads on Open VSX, thank you! To celebrate, Agentville now costs **€0,99, once**
+  (it was €2,99). Still a free week first, and still no subscription. The city celebrates
+  with fireworks the first time you open it.
+- **Share your city:** the camera button saves a picture of your city, signed in a corner,
+  ready to post.
+- After a few days and a few sessions, Agentville asks once whether you'd rate it on Open VSX
+  (ask later, or never again, as you like).
+
 ## 1.0.9 (2026-11-29)
 
 - New theme, **Christmas** (⚙ → Theme): a winter night with snow, buildings outlined in warm
