@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0 (2026-12-27)
+
+- Agentville is on the **VS Code Marketplace**: search for it in the Extensions view.
+- New theme, **New Year** (Pro): a gold-and-silver night, a ball on a tall mast in the middle of
+  the city with next year shining under it, and fireworks. In the last minute of the year the
+  ball comes down, and at midnight the whole city lights up.
+- **Fireworks in every theme** on December 31 and January 1: rockets go up over your city.
+- **Your own agents** (`~/.claude/agents`, or a project's `.claude/agents`) walk the city as
+  themselves: in the color their file sets, with their model on their label and an orb sized by
+  it. The panel lists them with how often each worked this session.
+
 ## 1.1.1 (2026-12-19)
 
 - Closer to VS Code's guidelines for extensions: dialogs only when there's a choice to make

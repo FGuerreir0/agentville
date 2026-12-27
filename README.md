@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=fguerreir0.agentville"><img src="https://img.shields.io/badge/VS%20Code%20Marketplace-install-3df2ff" alt="Get it on the VS Code Marketplace"></a>
   <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/v/fguerreir0/agentville?label=Open%20VSX&color=3df2ff" alt="Open VSX version"></a>
   <a href="https://open-vsx.org/extension/fguerreir0/agentville"><img src="https://img.shields.io/open-vsx/dt/fguerreir0/agentville?label=installs&color=ff8a4c" alt="Installs"></a>
   <img src="https://img.shields.io/badge/price-free%20%C2%B7%20Pro%20%E2%82%AC0%2C99%20once-46ff9a" alt="Free, with Pro for €0,99 once">
@@ -31,33 +32,30 @@ a **!**, so you never miss it.
 
 ---
 
-<h2 align="center">🎄 New for the holidays: the Christmas theme</h2>
+<h2 align="center">🎆 Ring in the new year: the New Year theme</h2>
 
 <p align="center">
-  <img src="docs/media/christmas.gif" alt="A giant Christmas tree in the middle of the city, with twinkling lights and a star, snow falling over buildings outlined in warm fairy lights" width="760">
+  <img src="docs/media/newyear.gif" alt="The New Year theme: a ball on a tall mast in the middle of the city, next year shining under it, fireworks bursting over buildings outlined in gold" width="760">
 </p>
 
 <p align="center">
-  A winter night over your code. A <b>giant Christmas tree</b> rises from a plaza in the middle
-  of the city, with a twinkling garland, baubles and a star on top. Snow falls, the buildings
-  are outlined in warm fairy lights, and when Claude and its subagents have nothing to do, they
-  <b>gather around the tree</b>.<br><br>
-  <b>⚙ → Theme → Christmas</b>
+  A gold-and-silver night over your code. A <b>ball on a tall mast</b> rises from a plaza in the
+  middle of the city, with next year shining under it, and fireworks burst over the roofs. In the
+  last minute of the year the ball comes down, and at midnight the whole city lights up.<br><br>
+  And in <b>every theme</b>, on December 31 and January 1, rockets go up over your city.<br><br>
+  <b>⚙ → Theme → New Year</b>
 </p>
 
 ---
 
 ## Install
 
-1. **Install Agentville in VS Code.** The Marketplace listing is on its way. Until then,
-   install it from a file:
-   1. On [Open VSX](https://open-vsx.org/extension/fguerreir0/agentville), click **Download**
-      to get `fguerreir0.agentville-<version>.vsix`.
-   2. In VS Code, open the Extensions view (`Ctrl+Shift+X`, or `Cmd+Shift+X` on a Mac), click
-      **⋯** at its top, choose **Install from VSIX…**, and pick the file.
-   3. Reload the window when VS Code asks.
+1. **Install Agentville from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=fguerreir0.agentville).**
+   In VS Code, open the Extensions view (`Ctrl+Shift+X`, or `Cmd+Shift+X` on a Mac), search
+   **Agentville** and click **Install**.
 
-   Or from a terminal: `code --install-extension fguerreir0.agentville-<version>.vsix`.
+   It's also on [Open VSX](https://open-vsx.org/extension/fguerreir0/agentville) as a `.vsix`: download it, then in the Extensions view click
+   **⋯** → **Install from VSIX…** and pick the file.
 
    > **Don't double-click the `.vsix`.** On Windows with Visual Studio installed, that opens
    > Visual Studio's installer, which fails with *"One or more extensions are for Visual
@@ -90,15 +88,25 @@ Agentville keeps itself up to date.
 
 ## Themes
 
-Three looks, one click away in the **⚙** menu.
+Four looks, one click away in the **⚙** menu.
 
 <table>
   <tr>
-    <td width="33%" align="center"><img src="docs/media/landmarks.png" alt="The city in the Midnight theme: deep blue, cyan outlines"><br><b>Midnight</b><br><sub>Deep blue night, cyan outlines</sub></td>
-    <td width="33%" align="center"><img src="docs/media/theme-miami.png" alt="The city in the Miami theme: purple sky, turquoise buildings and a striped sun"><br><b>Miami</b> · Pro<br><sub>A neon coast: the sun sinks at dusk, a moon rises at night</sub></td>
-    <td width="33%" align="center"><img src="docs/media/theme-christmas.jpg" alt="The city in the Christmas theme: a giant tree in the middle, snow and fairy lights"><br><b>Christmas</b> · Pro<br><sub>A giant tree, fairy lights and snow</sub></td>
+    <td width="50%" align="center"><img src="docs/media/landmarks.png" alt="The city in the Midnight theme: deep blue, cyan outlines"><br><b>Midnight</b><br><sub>Deep blue night, cyan outlines</sub></td>
+    <td width="50%" align="center"><img src="docs/media/theme-miami.png" alt="The city in the Miami theme: purple sky, turquoise buildings and a striped sun"><br><b>Miami</b> · Pro<br><sub>A neon coast: the sun sinks at dusk, a moon rises at night</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/media/theme-christmas.jpg" alt="The city in the Christmas theme: a giant tree in the middle, snow and fairy lights"><br><b>Christmas</b> · Pro<br><sub>A giant tree, fairy lights and snow</sub></td>
+    <td width="50%" align="center"><img src="docs/media/theme-newyear.jpg" alt="The city in the New Year theme: a ball on a mast in the middle, next year in gold, fireworks"><br><b>New Year</b> · Pro<br><sub>A ball drop, next year in gold, fireworks</sub></td>
   </tr>
 </table>
+
+### Your own agents
+
+Defined your own Claude Code agents, in `~/.claude/agents` or your project's `.claude/agents`?
+Each one walks the city as itself: in the color its file sets, with its model on its label
+(`hopper · opus`), and a bigger orb for Opus, a smaller one for Haiku. The panel lists your agents
+and how often each one worked this session. Add or change one and the city knows at once.
 
 ### A city that lives
 
